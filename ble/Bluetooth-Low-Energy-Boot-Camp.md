@@ -10,7 +10,7 @@
 ## One Day Workshop
 | Time | Content |  
 |:---- |:----|    
-| 1 hour | [Hands on : Demos and Bootloader](BLE-Hands-on-Demos-and-Bootloader) |
+| 1 hour | [Hands on : Getting Started](BLE-Hands-on-Getting-Started) |
 | 1 hour | [Hands on : Beacon](BLE-Hands-on-Beacon) |
 | 1 hour | [Hands on : Simple Server and Using Network Analyzer](BLE-Hands-on-Simple-Server-and-Using-Network-Analyzer) |
 | 1 hour | [Hands on : Working with Charateristics](BLE-Hands-on-Working-with-Characteristics) |
