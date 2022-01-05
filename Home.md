@@ -1,1 +1,1 @@
-Welcome to the IoT-Developer-Boot-Camp wiki!
+Welcome to the IoT Developer Boot Camp wiki!
