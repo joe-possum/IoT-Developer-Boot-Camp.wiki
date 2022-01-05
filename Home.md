@@ -1,4 +1,4 @@
-![](files/home.png)Home | ![](files/zigbee-icon-30x30.png)[Zigbee](Zigbee-Boot-Camp) | ![](files/hardware-icon-grey-30x30.png)[Hardware](Hardware-Boot-Camp)
+![](files/home.png)Home | ![](files/bluetooth-icon-30x30.png)[BLE](Bluetooth-Low-Energy-Boot-Camp) | ![](files/zigbee-icon-30x30.png)[Zigbee](Zigbee-Boot-Camp) | ![](files/hardware-icon-grey-30x30.png)[Hardware](Hardware-Boot-Camp)
 
 ********
 # Welcome
@@ -18,6 +18,7 @@ And for the advanced level, we'd recommended to take a deep look into the Zigbee
 
 On top of this page, you will find several small icons following with text of wireless protocol name. 
 
+* __BLE__ introduce the knowledge about Bluetooth Low Energy
 * __Zigbee__ introduce the knowledge about Zigbee
 * __Hardware__ introduce the wireless hardware knowledge
 
