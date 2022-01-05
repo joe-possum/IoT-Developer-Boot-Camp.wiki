@@ -1,5 +1,3 @@
-English | [中文](Zigbee-Hands-on-Forming-and-Joining-CN) 
-
 <details>
 <summary><font size=5>Table of Contents</font> </summary>
 
@@ -47,7 +45,7 @@ Before proceeding too far, it is useful to understand the boot process which is 
 - First stage bootloader
 - Second stage bootloader
 - (Optional) Apploader
-- Application
+- Bluetooth LE Application
 
 ### 1.1.1 First stage bootloader
 In normal operation the First Stage bootloader verifies, then executes the Second Stage bootloader, but does have the capability to perform a firmware upgrade of the Second Stage bootloader.  For a Series 2 device (EFR32xG2* SoC or xGM2xx modules) the Secure Element handles the First Stage bootloader role.  For a Series 1 device (ERF32xG1* SoC or xGM1* modules) the First Stage bootloader exists in flash.  
@@ -58,6 +56,12 @@ In normal operation, the Second Stage bootloader verifies, then executes the fol
 ### 1.2.3 Optional Apploader
 By default the SoC example applications include Apploader, which is a standalone Bluetooth application with a small footprint.  In normal operation Apploader verifies, then executes the following application.  If activated, Apploader becomes a peripheral device using a custom protocol to perform an in-place Over-The-Air (OTA) upgrade of the following application.  This is very useful for devices which have insufficient flash available to perform an application based OTA upgrade where the application saves the potential upgrade image into a storage slot.
 
+### 1.1.4 Further Reading
+The following documents are excellent resources for in depth coverage of the above:
+[UG266: Silicon Labs Gecko Bootloader User's Guide](https://www.silabs.com/documents/public/user-guides/ug266-gecko-bootloader-user-guide.pdf)  
+[UG103.6: Bootloader Fundamentals](https://www.silabs.com/documents/public/user-guides/ug103-06-fundamentals-bootloading.pdf)  
+[AN1086: Using the Gecko Bootloader with the Silicon Labs Bluetooth® Applications](https://www.silabs.com/documents/public/application-notes/an1086-gecko-bootloader-bluetooth.pdf)  
+ 
 
 provide a step-by-step guide to create, build and run ZigBee 3.0 applications based on EmberZNet Stack 6.6.4. If you use a later release in the future, most of the instructions should be still applied, although there could be minor differences not foreseen at the time of this document.  
 These exercises help you get familiar with ZigBee 3.0 in the EmberZNet Stack, Simplicity Studio v4 development environment, and the Wireless Start Kit (WSTK) with EFR32MG12 SoC. We assume that you have a WSTK and the following software(Simplicity Studio and EmberZnet SDK).  
