@@ -1,0 +1,1 @@
+When Simplicity Studio is started for the first time, or when started in a new Workspace, the Launcher perpective is shown.
