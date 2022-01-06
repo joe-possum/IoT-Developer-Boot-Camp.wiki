@@ -24,6 +24,6 @@ The bootloader and application are now flashed to the attached device which has 
 If no Bluetooth demo applications are shown, you will need to skip ahead to the exercises where the bootloader and application are built from source projects.
 
 <div align="center">
-  <img src="files/BLE-Hands-on-Getting-Started-Flashing-SoC-Thermometer-Demo/flashing.png">  
+  <img src="files/BLE-Hands-on-Getting-Started-Flash-SoC-Thermometer-Demo/no-demo-available.png">  
 </div>  
 </br>  
