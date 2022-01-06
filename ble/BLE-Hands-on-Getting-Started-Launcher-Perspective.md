@@ -15,7 +15,7 @@ Clicking on the WSTK in the Debug Adapter panel (1) will display infomation on t
   <img src="files/BLE-Hands-on-Getting-Started-Launcher-Perspective/launcher-perspective-3.png">  
 </div>
 
-The remained of this page will cover possible issues and how to resolve them.
+The remainer of this page will cover possible issues and how to resolve them.
 
 ## Launcher Tab is not present
 The Launcher perspective can be opened from the Open Perspective icon (1), then selecting Launcher (2) from the dialog which opens.
