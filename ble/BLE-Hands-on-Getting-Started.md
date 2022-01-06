@@ -67,7 +67,8 @@ Ideally you would work through the following sections in order, however in some 
 
 - [Simplicity Studio - Launcher Perspective](BLE-Hands-on-Getting-Started-Launcher-Perspective) This perspective is the starting point for many of the early exercises.
 - [Simplicity Studio - Using Commander](BLE-Hands-on-Getting-Started-Using-Commander)  Using Simplicity Commander to examine the connected device.
-- [Simplicity Studio - Flashing Health Thermometer Demo](BLE-Hands-on-Getting-Started-Flash-SoC-Thermometer-Demo)
+- [Simplicity Studio - Flashing Health Thermometer Demo](BLE-Hands-on-Getting-Started-Flash-SoC-Thermometer-Demo) - Attempt to run a prebuilt demo.  If this step is not available for the radio board you are using, skip ahead to the execises for building and flashing the bootloader and the application, then return to the EFR Connect exercise.
+- [EFR Connect - Health Thermometer](BLE-Hands-on-Getting-Started-EFR-Connect-Health-Themometer)
 
 provide a step-by-step guide to create, build and run ZigBee 3.0 applications based on EmberZNet Stack 6.6.4. If you use a later release in the future, most of the instructions should be still applied, although there could be minor differences not foreseen at the time of this document.  
 These exercises help you get familiar with ZigBee 3.0 in the EmberZNet Stack, Simplicity Studio v4 development environment, and the Wireless Start Kit (WSTK) with EFR32MG12 SoC. We assume that you have a WSTK and the following software(Simplicity Studio and EmberZnet SDK).  
