@@ -65,7 +65,7 @@ The following documents are excellent resources for in depth coverage of the abo
 # 2. First Steps
 Ideally you would work through the following sections in order, however in some cases this will not be possible.  I suggest opening the sections in a new tab so you can navigate back to this list easily. (Right click on link in most browsers)
 
-- [Simplicity Studio Launcher - Perspective](BLE-Hands-on-Getting-Started-Launcher-Perspective)
+- [Simplicity Studio - Launcher Perspective](BLE-Hands-on-Getting-Started-Launcher-Perspective)
 - [Simplicity Studio - Using Commander](BLE-Hands-on-Getting-Started-Using-Commander)
 
 provide a step-by-step guide to create, build and run ZigBee 3.0 applications based on EmberZNet Stack 6.6.4. If you use a later release in the future, most of the instructions should be still applied, although there could be minor differences not foreseen at the time of this document.  
