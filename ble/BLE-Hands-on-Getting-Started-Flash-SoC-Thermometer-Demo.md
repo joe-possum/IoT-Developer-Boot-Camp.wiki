@@ -7,14 +7,14 @@ Not all demos include a bootloader, but those with a name starting with "Bluetoo
 Starting from the Launcher perspective, select the WSTK (1) and then select the "EXAMPLE PROJECTS & DEMOS" tab (2).  To filter through the available examples, you can select only demos (3) and show only Bluetooth (4).  Scrolling through the resources locate the "Bluetooth - SoC Thermometer" demo (5).  Note the "Demo" tag at the top left and the "RUN" button.
 
 <div align="center">
-  <img src="files/BLE-Hands-on-Getting-Started-Flashing-SoC-Thermometer-Demo/launcher.png">  
+  <img src="files/BLE-Hands-on-Getting-Started-Flash-SoC-Thermometer-Demo/launcher.png">  
 </div>  
 </br>  
 
 Click the RUN button.  A dialog will briefly appear indicating the progress of the flashing operation.
 
 <div align="center">
-  <img src="files/BLE-Hands-on-Getting-Started-Flashing-SoC-Thermometer-Demo/flashing.png">  
+  <img src="files/BLE-Hands-on-Getting-Started-Flash-SoC-Thermometer-Demo/flashing.png">  
 </div>  
 </br>  
 
