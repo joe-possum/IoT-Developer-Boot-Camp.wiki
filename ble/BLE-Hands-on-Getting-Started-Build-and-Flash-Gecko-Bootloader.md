@@ -7,7 +7,7 @@ In the Launcher perspective, select the WSTK and from the "EXAMPLE PROJECTS & DE
 </div>  
 </br>  
 
-Click the "CREATE" button for the project with the appropriate flash size.  This will open a configuration dialog.  For our purposes the default settings are fine, click "FINISH".
+Click the "CREATE" button for the project with the appropriate flash size.  This will open a configuration dialog.  For our purposes the default settings are fine, click "FINISH" (1).
 
 <div align="center">
   <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-Gecko-Bootloader/configuration.png"> 
@@ -21,14 +21,14 @@ A dialog will display the progess as the project is created.
 </div>  
 </br>  
 
-Finally the Simplicity IDE perspective is opened with the newly created Gecko Bootloader project.  While the GBL has many configuration options, the defaults will be fine.  Select the project root in the Project Explorer panel (1).  Click the Build icon (2).
+Finally the Simplicity IDE perspective is opened with the newly created Gecko Bootloader project.  While the GBL has many configuration options, the defaults will be fine.  Select the project root in the Project Explorer panel (2).  Click the Build icon (3).
 
 <div align="center">
   <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-Gecko-Bootloader/build-1.png"> 
 </div>  
 </br>  
 
-A progress dialog will appear (3).  The build process can be seen in the console (4).
+A progress dialog will appear (4).  The build process can be seen in the console (5).
 
 <div align="center">
   <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-Gecko-Bootloader/build-2.png"> 
