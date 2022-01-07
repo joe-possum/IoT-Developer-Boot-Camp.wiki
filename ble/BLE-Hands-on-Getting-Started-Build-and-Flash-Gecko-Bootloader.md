@@ -49,7 +49,7 @@ Right click on one of the encoded images (.s37 or .hex) and select "Flash to Dev
 </div>  
 </br>  
 
-A dialog for the Flash Programmer will appear.  It should be noted that it is not necessary to click the "Erase" (5) button before clicking "Program" (6).  As the device is programmed any page to be written will be automatically erased.  The "Erase" button will erase all main flash which is sometimes useful, but given that a bootloader needs an application to load, and an application needs a bootloader, only use "Erase" when you really want to start from scratch.  Click "Program".
+A dialog for the Flash Programmer will appear.  It should be noted that it is not necessary to click the "Erase" (6) button before clicking "Program" (7).  As the device is programmed any page to be written will be automatically erased.  The "Erase" button will erase all main flash which is sometimes useful, but given that a bootloader needs an application to load, and an application needs a bootloader, only use "Erase" when you really want to start from scratch.  Click "Program".
 
 <div align="center">
   <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-Gecko-Bootloader/flash-2.png"> 
