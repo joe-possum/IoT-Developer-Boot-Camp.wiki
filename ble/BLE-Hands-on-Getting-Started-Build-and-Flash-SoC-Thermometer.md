@@ -1,61 +1,39 @@
-In this exercise we use Simplicity Studio to build a Gecko Bootloader project and flash it to the device.  It will be useful to know the size of the flash on the device from the Using Commander execise.
+In this exercise we use Simplicity Studio to build the Bluetooth - SoC Thermometer project and flash it to the device.  Since this procedure is very similar to the steps in the Gecko Bootloader exercise, instructions here will be less detailed.
 
-In the Launcher perspective, select the WSTK and from the "EXAMPLE PROJECTS & DEMOS" tab, filter for Example Projects of Bootloader technology.  You should find a number of projects called "Internal Storage Bootloader (single image on XMb/XkB device).
+In the Launcher perspective, select the WSTK and from the "EXAMPLE PROJECTS & DEMOS" tab, filter for Example Projects of Bluetooth technology.  You should find a project with the name "Bluetooth - SoC Thermometer" or "Bluetooth - SoC Themometer (Mock)", possibly both.  The "Mock" version simulates measurments, while the other uses real measurements.  There are additional similarly named projects like "Bluetooth - SoC Thermometer FreeRTOS" or "Bluetooth - SoC Thermometer Micrium", these include a Real Time Operating System.  We want to start with the simpler version.
 
 <div align="center">
-  <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-Gecko-Bootloader/launcher.png"> 
+  <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-SoC-Thermometer/launcher.png"> 
 </div>  
 </br>  
 
-Click the "CREATE" button for the project with the appropriate flash size.  This will open a configuration dialog.  For our purposes the default settings are fine, click "FINISH" (1).
+As with the Gecko Bootloader project, click the CREATE button and click FINISH in the configuration dialog.
 
 <div align="center">
-  <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-Gecko-Bootloader/configuration.png"> 
+  <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-SoC-Thermometer/configuration.png"> 
 </div>  
 </br>  
 
-A dialog will display the progess as the project is created.
+
+Select the project root in the Project Explorer panel and click Build icon.  Since you now have multiple projects open in the project Explorer, it is important to indicate which project is to be built.
 
 <div align="center">
-  <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-Gecko-Bootloader/create-progress.png"> 
+  <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-SoC-Thermometer/build.png"> 
 </div>  
 </br>  
 
-Finally the Simplicity IDE perspective is opened with the newly created Gecko Bootloader project.  While the GBL has many configuration options, the defaults will be fine.  Select the project root in the Project Explorer panel (2).  Click the Build icon (3).
+Again a Binaries folder should appear and flash one of the encoded images to the device (right click on image).
 
 <div align="center">
-  <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-Gecko-Bootloader/build-1.png"> 
+  <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-SoC-Thermometer/flash-1.png"> 
 </div>  
 </br>  
 
-A progress dialog will appear (4).  The build process can be seen in the console (5).
+Program the device.
 
 <div align="center">
-  <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-Gecko-Bootloader/build-2.png"> 
+  <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-SoC-Thermometer/flash-2.png"> 
 </div>  
 </br>  
 
-Once the build hs successfully completed, a new folder will appear in the Project Explorer, Binaries.  Here we will see a difference between Series 1 and Series 2 devices.  ERROR --- GBL does not appear to generate -combined image for any Series 1 devices.
-
-<div align="center">
-  <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-Gecko-Bootloader/build-3.png"> 
-</div>  
-</br>  
-
-Right click on one of the encoded images (.s37 or .hex) and select "Flash to Device..."
-
-<div align="center">
-  <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-Gecko-Bootloader/flash-1.png"> 
-</div>  
-</br>  
-
-A dialog for the Flash Programmer will appear.  It should be noted that it is not necessary to click the "Erase" (6) button before clicking "Program" (7).  As the device is programmed any page to be written will be automatically erased.  The "Erase" button will erase all main flash which is sometimes useful, but given that a bootloader needs an application to load, and an application needs a bootloader, only use "Erase" when you really want to start from scratch.  Click "Program".
-
-<div align="center">
-  <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-Gecko-Bootloader/flash-2.png"> 
-</div>  
-</br>  
-
-A progress dialog will briefly appear.
-
-The bootloader is now programmed to the device.  If you already have an application flashed to the device, it will will be executed by the new bootloader.  You could verify this with EFR Connect.
+The device is now fully programmed.  Verfy with EFR Connect exercise.  In the following exercise we will examine the code.
