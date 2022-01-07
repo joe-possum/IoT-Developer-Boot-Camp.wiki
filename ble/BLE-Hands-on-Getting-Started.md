@@ -71,6 +71,7 @@ Ideally you would work through the following sections in order, however in some 
 - [EFR Connect - Health Thermometer](BLE-Hands-on-Getting-Started-EFR-Connect-Health-Thermometer) Use the EFR Connect Health Thermometer viewer to interact with device running the Bluetooth - SoC Thermometer firmware.
 - [Simplicity Studio - Build and Flash Gecko Bootloader](BLE-Hands-on-Getting-Started-Build-and-Flash-Gecko-Bootloader) - Build Gecko Bootloader from source project and flash to device.
 - [Simplicity Studio - Build and Flash SoC Thermometer](BLE-Hands-on-Getting-Started-Build-and-Flash-SoC-Thermometer) - Build Bluetooth - SoC Thermometer from source project and flash to device.
+- [Quick Overview of SoC Thermometer code](BLE-Hands-on-Getting-Started-Basic-Structure-of-a-Bluetooth-Application) - A quick review of stucture of a simple Bluetooth application.
 
 
 provide a step-by-step guide to create, build and run ZigBee 3.0 applications based on EmberZNet Stack 6.6.4. If you use a later release in the future, most of the instructions should be still applied, although there could be minor differences not foreseen at the time of this document.  
