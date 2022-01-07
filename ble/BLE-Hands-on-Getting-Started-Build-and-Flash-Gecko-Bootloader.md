@@ -30,19 +30,29 @@ Finally the Simplicity IDE perspective is opened with the newly created Gecko Bo
 
 A progress dialog will appear (3).  The build process can be seen in the console (4).
 
-Once the build hs successfully completed, a new folder will appear in the Project Explorer, Binaries.  Here we will see a difference between Series 1 and Series 2 devices.  ERROR --- GBL does not appear to generate -combined image for any Series 1 devices.
-
 <div align="center">
   <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-Gecko-Bootloader/build-2.png"> 
 </div>  
 </br>  
 
+Once the build hs successfully completed, a new folder will appear in the Project Explorer, Binaries.  Here we will see a difference between Series 1 and Series 2 devices.  ERROR --- GBL does not appear to generate -combined image for any Series 1 devices.
+
+<div align="center">
+  <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-Gecko-Bootloader/build-3.png"> 
+</div>  
+</br>  
+
 Right click on one of the encoded images (.s37 or .hex) and select "Flash to Device..."
+
+<div align="center">
+  <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-Gecko-Bootloader/flash-1.png"> 
+</div>  
+</br>  
 
 A dialog for the Flash Programmer will appear.  It should be noted that it is not necessary to click the "Erase" (5) button before clicking "Program" (6).  As the device is programmed any page to be written will be automatically erased.  The "Erase" button will erase all main flash which is sometimes useful, but given that a bootloader needs an application to load, and an application needs a bootloader, only use "Erase" when you really want to start from scratch.  Click "Program".
 
 <div align="center">
-  <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-Gecko-Bootloader/build-3.png"> 
+  <img src="files/BLE-Hands-on-Getting-Started-Build-and-Flash-Gecko-Bootloader/flash-2.png"> 
 </div>  
 </br>  
 
