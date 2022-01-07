@@ -7,7 +7,9 @@ Returning to the Simplicity IDE perspective, locate the file "app.c" (1) in the 
 </div>  
 </br>  
 
-Since this is an interesting location, we can add a break point here.  Right click on the line number to the left of the "app_log_info()" call and select "Toggle Breakpoint" from the context menu.
+The next function of interest is "app-process_action() (3)."  This function is called each time the device is awake.  A simple application will generally be driven by events, but in situations where, for example, you may want to send large amounts of data using notifications, this would be useful. (general method would be to attempt to send notifications until the stack indicates no more memory is available.  This is due to the queue of pending messages getting filled.   After returning from this function the device can sleep until the next connection event. When the next connection event occurs, many of the notificatons can be sent freeing space allowing more notification to be queued.)
+
+Since "app_init()" is an interesting location, we can add a break point here.  Right click on the line number to the left of the "app_log_info()" call and select "Toggle Breakpoint" from the context menu.
 
 <div align="center">
   <img src="files/BLE-Hands-on-Getting-Started-Basic-Structure-of-a-Bluetooth-Application/toggle-breakpoint-1.png"> 
@@ -20,8 +22,6 @@ The breakpoint will be indicated by a blue filled circle to the left of the line
   <img src="files/BLE-Hands-on-Getting-Started-Basic-Structure-of-a-Bluetooth-Application/toggle-breakpoint-2.png"> 
 </div>  
 </br>  
-
-The next function of interest is "app-process_action() (3)."  This function is called each time the device is awake.  A simple application will generally be driven by events, but in situations where, for example, you may want to send large amounts of data using notifications, this would be useful. (general method would be to attempt to send notifications until the stack indicates no more memory is available.  This is due to the queue of pending messages getting filled.   After returning from this function the device can sleep until the next connection event. When the next connection event occurs, many of the notificatons can be sent freeing space allowing more notification to be queued.)
 
 The function "sl_bt_on_event()" (4) is called each time the stack needs pass an event to the application.  The first event delivered is the system-boot event, indicating that the stack is ready to receive commands.  We can set a breakpoint to capture this event, again right clicking on the line number to the left of the "app_log_info()" call (line 108 shown below).
 
