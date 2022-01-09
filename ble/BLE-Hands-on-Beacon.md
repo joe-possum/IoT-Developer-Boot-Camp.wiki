@@ -6,11 +6,11 @@ As covered in the earlier Boot Camp material, a beacon broadcasts information wi
 The Bluetooth Core specification (Section 11, in Version 5.3, Vol 3, Part C) describes the format of AdvData as follows:
 > The data consists of a significant part and a nonsignificant part. The significant part contains a sequence of AD structures. Each AD structure shall have a Length field of one octet, which contains the Length value, and a Data field of Length octets. The first octet of the Data field contains the AD type field. The content of the remaining Length - 1 octets in the Data field depends on the value of the AD type field and is called the AD data.
 
-[![AdvData](files/BLE-Hands-on-Beacon/AdvData.svg)]
+![AdvData](files/BLE-Hands-on-Beacon/AdvData.svg)
 
 By way of example, the AdvData for the SoC Thermometer example contains the following:
 
-[![AdvData](../files/BLE-Hands-on-Beacon/Thermometer-Example.svg)]
+![AdvData](files/BLE-Hands-on-Beacon/Thermometer-Example.svg)
 
 This encodes the following:
 
@@ -42,13 +42,13 @@ The Eddystone Beacon specification is published at [Github/google/eddystone](htt
 
 An Eddystone Frame for unencrypted TLM data is encoded as 
   
-[![AdvData](files/BLE-Hands-on-Beacon/TLM.svg)]
+![AdvData](files/BLE-Hands-on-Beacon/TLM.svg)
 
 All multibyte fields are big endian so conversion will be required since the Gecko devices are little endian.  In the case where a device is not powered from a battery, Battery Voltage should be zeroed.   Beacon Temperature is specified as Celcius in "8.8 fixed-point notation" with a link that appears to suffered link-rot, however appears to agree with round(256*celcius).   If not supported the value should be set to 0x8000, -128 °C.  PDU count is the running count of advertisement frames of all types emitted by the beacon since power-up or reboot.  Time Since Power On is a 0.1 second resolution counter that represents time since beacon power-up or reboot.
 
 The total payload we need to produce is
 
-[![AdvData](files/BLE-Hands-on-Beacon/tlm-packet.svg)]
+![AdvData](files/BLE-Hands-on-Beacon/tlm-packet.svg)
 
 ## Sources of Data
 
