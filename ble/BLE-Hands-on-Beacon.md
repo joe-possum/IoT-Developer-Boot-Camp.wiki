@@ -253,4 +253,4 @@ Replacing the hard coded values in the beacon with real values is left as an exe
 * The values fetched by [sl\_bt\_system\_get\_counters()](https://docs.silabs.com/bluetooth/3.3/a00031#ga6a5b4be087b9cfe14368a848a4414cef) at 16-bit, but the advertisement counter in the TLM frame is 32-bit.
 * [sl\_bt\_system\_get\_counters()](https://docs.silabs.com/bluetooth/3.3/a00031#ga6a5b4be087b9cfe14368a848a4414cef) has a reset flag which will clear the counters after reading.
 
-If you get stuck, you can take a look at my [solution]()
+If you get stuck, you can take a look at my [solution](BLE-Hands-on-Beacon-Solution).
