@@ -41,12 +41,13 @@ The following is my entire "app.c" which can be dropped in to **Bluetooth - SoC 
 	  sl_status_t sc;
 	  uint16_t tx_packets, rx_packets, crc_errors, failures;
 	  int16_t temperature = TEMPDRV_GetTemp() << 8;
+	  uint32_t time = 10*sl_sleeptimer_get_tick_count64()/sl_sleeptimer_get_timer_frequency();
 	  sc = sl_bt_system_get_counters(1, &tx_packets, &rx_packets, &crc_errors, &failures);
 	  app_assert_status(sc);
 	  advCount += rx_packets;
 	  advData.be_temperature = __builtin_bswap16((int16_t) temperature);
 	  advData.be_pduCount = __builtin_bswap32(advCount);
-	  advData.be_time = __builtin_bswap32((uint32_t)(10*sl_sleeptimer_get_tick_count64()/sl_sleeptimer_get_timer_frequency()));
+	  advData.be_time = __builtin_bswap32(time);
 	  sc = sl_bt_legacy_advertiser_set_data(advertising_set_handle, 0, 22, (uint8_t*)&advData);
 	  app_assert_status(sc);
 	}
