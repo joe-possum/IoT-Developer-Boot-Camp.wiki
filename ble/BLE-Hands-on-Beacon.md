@@ -224,11 +224,11 @@ Repeat the procedure to execute the application under debugger control.  After r
 
 ## Test with EFR Connect
 
-Reopen the **EFR Connect** mobile app.  This time switch to **Developer** view (6) and select the **Browser** icon, (7).  This will list all Bluetooth advertisers observed.  
+Reopen the **EFR Connect** mobile app.  This time switch to **Developer** view (6) and select the **Browser** icon, (7).  
 
 ![AdvData](files/BLE-Hands-on-Beacon/app-browser.png)
 
-If you are in a confronted with a massive list you can simplify life by sorting (8) devices by RSSI . 
+This will list all Bluetooth advertisers observed.  If you are in a confronted with a massive list you can simplify life by sorting (8) devices by RSSI . 
 
 ![AdvData](files/BLE-Hands-on-Beacon/app-sort-1.png)
 
