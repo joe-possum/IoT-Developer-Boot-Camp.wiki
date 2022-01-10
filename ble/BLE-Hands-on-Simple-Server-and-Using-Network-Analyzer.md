@@ -44,7 +44,7 @@ Zooming in on a single cluster, we can see a single advertising event.  Notice h
 
 Select a single advertisement in the **Events** pane and expand "BLE Advertisement Data" in the **Event Details** pane.  Note how the bytes in the **Hex Dump** pane are highlighted to match the selected field.  Expand "Radio Info EFR32", this is some of the meta-data.  Verify that in a single advertising event the same data is transmitted on all three advertising channels once (Network Analyzer indicate physical channels 0, 12 & 39 rather than Bluetooth labeling 37,38 & 39).
 
-![AdvData](files/BLE-Hands-on-Simple-Server-and-Using-Network-Analyzer/zoom-4.png)
+![AdvData](files/BLE-Hands-on-Simple-Server-and-Using-Network-Analyzer/decoding-adv.png)
 
 Close the the "Live" capture.  Locate the device in the **EFR Connect** browser.  Notice that the entry now has a **Connect** button.  If this is not the case, the app may be confused by the device's change in identity since it was a beacon.  Close and reopen the app in this case.  We will now capture a complete connection.  Start a new capture, once you see advertising events appearing in the timeline, tap **Connect** on the app.  Wait for a few seconds after the app displays information about the services found, then click **Connections** or swipe right and disconnect.
 
