@@ -3,6 +3,7 @@
 	#include "sl_bluetooth.h"
 	#include "gatt_db.h"
 	#include "app.h"
+	#include "sl_sensor_rht.h"
 	
 	// The advertising set handle allocated from Bluetooth stack.
 	static uint8_t advertising_set_handle = 0xff;
