@@ -95,7 +95,8 @@ This should be initialized in`app_init`
 Implementing a working Health Thermometer server is left as an exercise.  The following hints may help:
 * The event [structure](https://docs.silabs.com/bluetooth/3.3/a00056#a00193) for the connection-opened event includes the connection.
 * A simple method to send indications at reasonable intervals would be to send an indication every n-th time `app_process_action` is called.
- 
+
+My [solution](BLE-Hands-on-Working-with-Characteristics-Solution)
 # Reference Materials
 
 * [UG438: GATT Configurator User's Guide in Bluetooth SDK v3.x](https://www.silabs.com/documents/public/user-guides/ug438-gatt-configurator-users-guide-sdk-v3x.pdf)

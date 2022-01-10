@@ -1,1 +1,2 @@
-Placeholder
+Returning to the GATT Configurator and selecting the Temperature Measurement characteristic, we can add the requirement that a client must be bonded to access the characteristic.  When a non-bonded client makes a request for a protected characteristic the client will receive an error indicating that the characteristic requires bonded access.  Fortunately, most mobile phones will react by requesting security increase, which if configured correctly will result in a bonding relationship between the device and the mobile phone.
+
