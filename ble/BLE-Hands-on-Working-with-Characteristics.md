@@ -22,6 +22,8 @@ The **USER HEX UTF-8** selector (3) will modify how the stack will process read 
 
 Change the value of the Device Name characteristic and adjust the length to match.  We are going to add the Health Thermometer Service to the project.  The GATT Configurator contains a comprehensive set of Bluetooth SIG defined profiles, services and characteristics which can easily be added to a project.  Click on the Add icon (4) this changes the view in the right-hand pane.  Expand the Health Thermometer profile.  It requires two services, Health Thermometer and Device Information which is already present.  Notice that when the mouse hovers over a profile of service, a plus icon appears to the right.  Click on the plus icon to the right of the Health Thermometer service (5).
 
+![AdvData](files/BLE-Hands-on-Working-with-Characteristics/add.png)
+
 Switching back to edit mode, expand the  newly added Health Thermometer service.  There are a number of characteristics and descriptors which indicate they require configuration.  For simplicity we only need include the Temperature Measurement and Temperature Type characteristics.  We can delete Intermediate Temperature and Measurement Interval using the Delete icon.  Since we are not configuring the Temperature Measurement's Client Characteristic Configuration descriptor, we can also delete it also.
 
 Selecting the Temperature Measurement characteristic, enable the indicate property and set the length to 5.  There are a number of optional fields we will implement the simplest.
