@@ -1,6 +1,6 @@
 In this worksheet we introduce bonding and protecting a characteristic so it can only be read by a client with a bonding relationship.
 
-If you have received warnings about the SE firmware version not matching the SDK requirements, 
+If you have received warnings about the SE firmware version not matching the SDK requirements, you should upgrade SE firmware before proceeding.
  
 Returning to the GATT Configurator and selecting the Temperature Measurement characteristic, we can add the requirement that a client must be bonded to access the characteristic.  When a non-bonded client makes a request for a protected characteristic the client will receive an error indicating that the characteristic requires bonded access.  Fortunately, most mobile phones will react by requesting security increase, which if configured correctly will result in a bonding relationship between the device and the mobile phone.
 
@@ -45,6 +45,8 @@ The checking the state in the system-boot handler and calling [`sl_bt_sm_delete_
 	}
 	
 
-# Implementation
+# Implement and Verify
 
-Verify that bonding works as expected.
+* Add bonding requirement to secure_thermometer firmware.
+* Verify that bonding works as expected.
+* Try capturing PTI traffic during bonding and when bonded.
