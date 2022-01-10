@@ -54,7 +54,7 @@ We can actually see all the transactions during the connection in a single scree
 
 ## Additional Exercise
 
-* Try capturing the PTI data of EFR Connect Demo Health Thermometer interacting with the device.  Can you set the temperature measurements being transfered?
+* Try capturing the PTI data of EFR Connect Demo Health Thermometer interacting with the device.  Can you identify the temperature measurements being transfered?
 * Capture the PTI data from the Eddystone TLM beacon of the previous exercise.
 * Can you identify differences in timing between the packets transmitted in a single advertising interval for a non-connaectable non-scannable advertisement vs a scannable connectable advertisement.  How would this impact energy consumption?
 * Can you examine an advertising packet to determine if the device will respond to a connection or scan request?
